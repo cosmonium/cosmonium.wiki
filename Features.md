@@ -9,12 +9,25 @@
 |Deformed cube|Y|Y|Y|
 |Mesh|Y|||
 
-* Spheroid : Simple sphere, ico-sphere, deformed cube
-* Patched spheroid : simple sphere, deformed cube
-* Mesh
-* Heightmap
-
+Supported mesh format : See assimp
 ### Textures
+
+* Simple texture supported format : PNG, JPEG, BMP, ...
+* Celestia virtual textures
+* Space Engine textures
+
+### Heightmap
+
+### Orbits
+
+* Fixed position
+* Circular orbit
+* Elliptical orbit
+
+### Rotations
+
+* Fixed rotation
+* Uniform rotation
 
 ## Feature parity with Celestia
 
