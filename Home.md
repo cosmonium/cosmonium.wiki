@@ -1,4 +1,4 @@
-# Cosmonium 
+![Cosmonium](https://github.com/cosmonium/cosmonium/wiki/images/cosmonium.png)
 
 Cosmonium is a 3D astronomy and space exploration program. 
 
