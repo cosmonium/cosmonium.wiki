@@ -2,7 +2,23 @@
 
 Cosmonium is a 3D astronomy and space exploration program. 
 
+## Requirements
+
+Cosmonium runs on Windows, Linux or MacOS machine with a graphic card supporting OpenGL 3.0 or better (OpenGL 4.5 is recommended).
+
 ## Installation 
+
+### From binary
+
+Not available yet :)
+
+### From source
+
+Download or clone this repository https://github.com/cosmonium/cosmonium.git
+
+Install dependencies
+
+    pip install -r requirements.txt
 
 To-do 
 
