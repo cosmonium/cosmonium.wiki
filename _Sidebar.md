@@ -5,5 +5,4 @@
   * [[Control]]
   * [[Scripting]]
   * [[Addons]]
-  * [[YAML Format]]
-
+  * [[Data|Cosmonium data]]
