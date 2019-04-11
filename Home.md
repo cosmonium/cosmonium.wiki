@@ -14,19 +14,31 @@ Not available yet :)
 
 ### From source
 
-Download or clone this repository https://github.com/cosmonium/cosmonium.git
+Clone this repository :
 
-Install dependencies
+    git clone --recursive https://github.com/cosmonium/cosmonium.git
 
+Install dependencies :
+
+Cosmonium requires Panda3D version 1.10.2 or greater and PyYAML, you can install them manually or use pip :
+
+    cd cosmonium
     pip install -r requirements.txt
-
-To-do 
 
 ## Usage
 
 ### Launch 
 
-To-do 
+
+Using Cosmonium data :
+
+    cd cosmonium
+    ./cosmonium.py
+
+Using Celestia data :
+
+    cd cosmonium
+    ./celestia.py
 
 ### User interface
 
