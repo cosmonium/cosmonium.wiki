@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Features]]
 * [[Download]]
+* [[Screenshots]]
 * Documentation
   * [[Control]]
   * [[Scripting]]
