@@ -3,6 +3,7 @@
 * [[Download]]
 * [[Screenshots]]
 * Documentation
+  * [[First steps]]
   * [[Control]]
   * [[Scripting]]
   * [[Addons]]
