@@ -2,7 +2,7 @@ When launching Cosmonium without a script or additional parameters, it will by d
 
 ## Screen overview
 
-Todo
+![Main screen](https://github.com/cosmonium/cosmonium/wiki/screenshots/earth.png)
 
 On the top left corner are informations about the currently selected body, or nothing if no body is selected.
 
