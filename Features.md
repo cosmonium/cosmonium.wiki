@@ -9,11 +9,11 @@
 |Deformed cube|Y|Y|Y|
 |Mesh|Y|||
 
-Supported mesh format : See assimp
+Supported mesh format: 3DS, OBJ, PLY, DAE, Blend,...  See assimp [documentation](https://github.com/assimp/assimp/blob/master/Readme.md) for the full list.
 ### Textures
 
-* Simple texture supported format : PNG, JPEG, BMP, ...
-* Celestia virtual textures
+* Simple texture supported format : PNG, JPEG, DDS, BMP, ...
+* Celestia virtual textures CTX
 * Space Engine textures
 
 ### Heightmap
