@@ -1,15 +1,31 @@
-## Cosmonium data
-
 Cosmonium configuration and data are stored in files using YAML format.
 
-### Configuration
+# Introduction 
 
-Todo
+# Data
 
-### Common data
+## Systems
 
-Todo
+## Bodies 
 
-### Main data
+### Stars
 
-Todo
+### Reflective bodies 
+
+## Common 
+
+### Orbits
+
+### Rotations
+
+### Reference frames
+
+### Surfaces 
+
+## Procedural
+
+### Noise 
+
+### Detailed map
+
+### Color map
