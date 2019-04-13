@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Features]]
 * [[Download]]
+* [[Installation]]
 * [[Screenshots]]
 * Documentation
   * [[First steps]]
