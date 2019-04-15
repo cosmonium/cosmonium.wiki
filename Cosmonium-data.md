@@ -87,7 +87,37 @@ Identical to system,  except there is no primary object.
 
 #### shape
 
-todo
+
+##### Static shape
+
+###### sphere
+
+No parameters
+
+###### icosphere
+
+* **subdivisions** : Number of subdivisions, optional, default is 3.
+
+##### Patched shape
+
+No parameters
+
+###### patched-sphere
+
+No parameters
+
+###### cube-sphere
+
+No parameters
+ 
+###### sqrt-sphere
+
+No parameters
+
+##### mesh
+
+* **model**: Path to the mesh model, mandatory.
+* **create-uv**: Generate cylindrical mapping UV map, optional, default is **false**.
 
 #### appearance
 
