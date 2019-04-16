@@ -38,7 +38,7 @@ Using Cosmonium data :
 Using Celestia data :
 
     cd cosmonium
-    ./celestia.py
+    ./cosmonium.py --celestia
 
 ### User interface
 
