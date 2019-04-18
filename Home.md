@@ -10,7 +10,7 @@ Cosmonium runs on Windows, Linux or MacOS machine with a graphic card supporting
 
 ### From binary
 
-Not available yet :)
+Download the package for your platform from here : https://github.com/cosmonium/cosmonium/releases
 
 ### From source
 
@@ -20,7 +20,7 @@ Clone this repository :
 
 Install dependencies :
 
-Cosmonium requires Panda3D version 1.10.2 or greater and PyYAML, you can install them manually or use pip :
+Cosmonium requires Panda3D version 1.10.2 or greater, you can install it manually or use pip :
 
     cd cosmonium
     pip install -r requirements.txt
@@ -29,16 +29,15 @@ Cosmonium requires Panda3D version 1.10.2 or greater and PyYAML, you can install
 
 ### Launch 
 
-
 Using Cosmonium data :
 
     cd cosmonium
-    ./cosmonium.py
+    ./main.py
 
 Using Celestia data :
 
     cd cosmonium
-    ./cosmonium.py --celestia
+    ./main.py --celestia
 
 ### User interface
 
