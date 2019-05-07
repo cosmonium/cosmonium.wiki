@@ -36,6 +36,21 @@ Inclusion is done using the **include** keyword, the included YAML file must con
     - include: earth/earth.yaml
 ```
 
+## Reference by name
+
+A limited number of object can be used by other object using their registered name, currently only the following objects support this feature : orbit, rotation, star-surface, height map, surface-category, data-source.
+
+```yaml
+- rotation:
+    name: unknown
+    category: uniform
+    type: uniform
+    frame: equatorial
+
+- planet:
+    rotation: unknown
+```
+
 ## Units
 
 Several object parameters can use different units to represent them, if the default unit is not adequate, another unit can be specified, usually by adding **-units** to the parameter.
