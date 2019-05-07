@@ -6,6 +6,6 @@
 * Documentation
   * [[First steps]]
   * [[Control]]
+  * [[Data|Cosmonium data]]
   * [[Scripting]]
   * [[Addons]]
-  * [[Data|Cosmonium data]]
