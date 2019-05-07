@@ -1,34 +1,79 @@
-## Static shapes
+Shapes are what defines the geometry of the body (and the appearance in case of mesh shape). There are three majors categories depending on the purpose of the shape.
+
+## Simple shapes
+
+Simple shape are a single geometry object used to render bodies that does not have close details
 
 ### Sphere
 
-* **type**: sphere
+#### Parameters
+
+* **type**: *sphere*
+
 No other parameters
 
 ### Icosphere
 
-* **type**: icosphere
+#### Parameters
+
+* **type**: *icosphere*
 * **subdivisions** : Number of subdivisions, optional, default is 3.
 
 ## Patched shapes
 
+Patched shapes are shapes composed of patches (usually square) that can be created, deleted, split or merged depending on the observer distance and required LOD level.
+
+Different kind of patches and mapping exists to adapt to existing texture or to diminish the mesh distortion.
+
 ### Sphere 
 
-* **type**: patched-sphere
+#### Parameters
+
+* **type**: *patched-sphere*
+
 No other parameters
 
 #### Spherified cube (using norm)
 
-* **type**: cube-sphere
+#### Parameters
+
+* **type**: *cube-sphere*
+
 No other parameters
  
 ### Spherified cube (less distortion)
 
-* **type**: sqrt-sphere
+#### Parameters
+
+* **type**: *sqrt-sphere*
+
 No other parameters
 
 ## Mesh
 
-* **type**: mesh
+Mesh shape is used to import more complex shapes like irregular moons, asteroids, spacecrafts, ...
+
+#### Parameters
+
+* **type**: *mesh*
 * **model**: Path to the mesh model, mandatory.
 * **create-uv**: Generate cylindrical mapping UV map, optional, default is **false**.
+
+#### Example
+
+```yaml
+- moon:
+    name: Phobos
+    surfaces:
+    - category: visible
+      source: thomas
+      shape:
+          type: mesh
+          model: phobos-thomas.ply
+          create-uv: true
+      appearance:
+      texture: textures/phobos-bw-stooke.png
+      lighting-model: lunar-lambert
+    orbit: phobos
+    rotation: phobos
+```
