@@ -19,7 +19,7 @@ A fixed orbit is used to orient a body relative to the reference frame, this is 
         angle: 99.6995
 ```
 
-## Uniform rotatiopn
+## Uniform rotation
 
 ### Parameters
 
