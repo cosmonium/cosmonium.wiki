@@ -4,9 +4,9 @@ The orbit object defines the displacement (or the absence of displacement) of th
 
 A fixed orbit is used to place a body at a fixed position relative to the reference frame, this is mainly used to place fixed stars and systems.
 
-### Definition
+### Parameters
 
-* **type**: fixed
+* **type**: *fixed*
 * **ra**: Right ascension, mandatory.
 * **ra-units**: Right ascension units, optional, default is **deg**.
 * **de**: Declination, mandatory.
@@ -30,7 +30,9 @@ A fixed orbit is used to place a body at a fixed position relative to the refere
 
 ## Elliptical orbit
 
-* **type**: elliptical
+### Parameters
+
+* **type**: *elliptic*
 * **semi-major-axis**: Orbit semi major axis, mandatory, unless pericenter distance is specified.
 * **semi-major-axis-units**: Semi major axis units, optional, default **AU**.
 * **pericenter-distance**: Distance to the orbit pericenter, optional, unless semi major axis is not specified.
@@ -47,3 +49,23 @@ A fixed orbit is used to place a body at a fixed position relative to the refere
 * **mean-longitude**: Orbit mean longitude in degrees, optional, default is 0, ignored if mean-anomaly is specified.
 * **epoch**: Epoch of the orbit parameters, optional, default is **J2000.0**.
 * **frame**: Reference frame of the orbit, optional, default is **J2000Ecliptic**.
+
+### Example
+
+```yaml
+spacecraft:
+    name: ISS
+    orbit:
+        type: elliptic
+        semi-major-axis: 6788
+        semi-major-axis-units: Km
+        eccentricity: 0.0001380
+        epoch: 2458590.049479
+        period: 1.545866464
+        period-units: Hour
+        inclination: 51.6394
+        ascending-node: 307.6103
+        arg-of-periapsis: 201.3746
+        mean-anomaly: 158.7348
+        frame: Equatorial
+```
