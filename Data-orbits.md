@@ -1,4 +1,4 @@
-The orbit object defines the displacement (or the absence of displacement) of the body around its parent. Currently only fixe posidtion orbit and keplerian orbits are supported.
+The orbit object defines the displacement (or the absence of displacement) of the body around its parent. Currently only fixe position orbit and keplerian orbits are supported.
 
 ## Fixed Orbit
 
