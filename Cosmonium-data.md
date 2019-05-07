@@ -11,31 +11,12 @@ Cosmonium configuration and data are stored in files using YAML format.
   * [[Planets, moons, spacecrafts, ...|data-reflectives]]
 * Components
   * [[Shapes|data-shapes]]
+  * [[Appearances|data-appearances]]
+  * [[Lighting models|data-lighting-model]]
   * [[Surfaces|data-surfaces]]
   * [[Rings|data-rings]]
   * [[Atmospheres|data-atmospheres]]
-
-
-#### appearance
-
-todo
-
-#### heightmap
-
-todo
-
-##### lighting-model
-
-todo
-
-#### control
-
-todo
-
-## Procedural
-
-### Noise 
-
-### Detailed map
-
-### Color map
+* Procedural
+  * [[Heightmaps|data-heightmap]]
+  * [[Textures control|data-texture-controls]]
+  * [[Noise|data-noises]]
