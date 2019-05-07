@@ -1,4 +1,11 @@
+The orbit object defines the displacement (or the absence of displacement) of the body around its parent. Currently only fixe posidtion orbit and keplerian orbits are supported.
+
 ## Fixed Orbit
+
+A fixed orbit is used to place a body at a fixed position relative to the reference frame, this is mainly used to place fixed stars and systems.
+
+### Definition
+
 * **type**: fixed
 * **ra**: Right ascension, mandatory.
 * **ra-units**: Right ascension units, optional, default is **deg**.
@@ -7,6 +14,19 @@
 * **distance**: Distance to the parent origin, mandatory.
 * **distance-units**: Distance units, optional, default is **pc**.
 * **frame**: Reference frame, optional, default is **J2000Equatorial**. 
+
+### Example
+
+```yaml
+- star:
+    name: [Polaris, ALF UMi, 1 UMi, HR 424, ADS 1477 AB, HIP 11767, HD 8890, SAO 308]
+    orbit:
+        type: fixed
+        ra: 37.9461
+        de: 89.2641
+        distance: 132.626
+        distance-units: pc
+```
 
 ## Elliptical orbit
 
