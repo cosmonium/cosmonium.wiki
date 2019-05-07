@@ -1,5 +1,3 @@
-Cosmonium configuration and data are stored in files using YAML format.
-
 * [[Introduction|data-introduction]]
 * Common configuration
   * [[Orbits|data-orbits]]
