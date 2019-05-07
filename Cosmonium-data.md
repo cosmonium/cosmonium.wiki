@@ -13,6 +13,7 @@
   * [[Lighting models|data-lighting-model]]
   * [[Surfaces|data-surfaces]]
   * [[Rings|data-rings]]
+  * [[Clouds|data-clouds]]
   * [[Atmospheres|data-atmospheres]]
 * Procedural
   * [[Heightmaps|data-heightmap]]
