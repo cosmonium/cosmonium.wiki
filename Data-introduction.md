@@ -6,7 +6,7 @@ An object is created either as a flat dict :
 
 ```yaml
 orbit:
-    type: elliptical
+    type: elliptic
     semi-major-axis: 0.3
     period: 0.3
 ``` 
@@ -65,9 +65,9 @@ rotation:
 ### Distance
 
 * **km** : Kilometer
-* **au** : Astronomical unit
-* **ly** : Light-year
-* **pc** : parsec
+* **au** : Astronomical Unit
+* **ly** : Light-Year
+* **pc** : Parsec
 
 ### Time
 
@@ -77,6 +77,6 @@ rotation:
 
 ### Angle
 
-* **deg** : degree
-* **hour** : hour angle
-* **rad** : radian
+* **deg** : Degree
+* **hour** : Hour Angle
+* **rad** : Radian
