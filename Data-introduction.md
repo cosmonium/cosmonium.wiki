@@ -80,3 +80,31 @@ rotation:
 * **deg** : Degree
 * **hour** : Hour Angle
 * **rad** : Radian
+
+## Source reference
+
+All the textures and object shapes come from third party sources and as such must be properly attributed. Data source are used to know the asset author, the copyright, the license and the source of the asset.
+
+All references have a unique id which can be used where the asset is actually used.
+
+### Parameters
+
+**type**: *data-sources*
+
+For each entry :
+
+* **name**: Name of the author of the asset, mandatory.
+* **copyright**: Copyright of the asset, optional.
+* **license**: License of the asset, optional.
+* **url**: URL were the asset was found, or URL of the author, optional.
+
+### Example
+
+```yaml
+data-sources:
+  stooke:
+    name: Phil Stooke
+    copyright: Stooke, P., Stooke Small Bodies Maps V3.0. MULTI-SA-MULTI-6-STOOKEMAPS-V3.0. NASA Planetary Data System, 2015.
+    license: Public Domain
+    url: https://sbn.psi.edu/pds/resource/stookemaps.html
+```
