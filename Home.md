@@ -8,36 +8,15 @@ Cosmonium runs on Windows, Linux or MacOS machine with a graphic card supporting
 
 ## Installation 
 
-### From binary
+Download the package for your platform from https://github.com/cosmonium/cosmonium/releases and extract the package archive file.
 
-Download the package for your platform from here : https://github.com/cosmonium/cosmonium/releases
-
-### From source
-
-Clone this repository :
-
-    git clone --recursive https://github.com/cosmonium/cosmonium.git
-
-Install dependencies :
-
-Cosmonium requires Panda3D version 1.10.2 or greater, you can install it manually or use pip :
-
-    cd cosmonium
-    pip install -r requirements.txt
+See [[Installation]] to install extra HD and UHD textures or to install from sources.
 
 ## Usage
 
-### Launch 
-
-Using Cosmonium data :
-
-    cd cosmonium
-    ./main.py
-
-Using Celestia data :
-
-    cd cosmonium
-    ./main.py --celestia
+* On Windows : enter the cosmonium directory and open *cosmonium.exe*
+* On MacOs : enter the cosmonium directory and open *cosmonium.app*
+* On Linux : enter the cosmonium directory and execute *cosmonium*
 
 ### User interface
 
@@ -45,7 +24,7 @@ Cosmonium user interface is heavily based on Celestia, most of the command and k
 
 ### Features
 
-Cosmonium is still in its infancy, but it is already usable to explore the planets and the moons of our solar system and the neighbour stars. See the [[features]] page for a complete list.
+Cosmonium is still in its infancy, but it is already usable to explore the planets and the moons of our solar system, all the neighbor or visible stars. See the [[features]] page for a complete list.
 
 ## License 
 
