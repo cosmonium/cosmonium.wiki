@@ -10,3 +10,4 @@
   * [[Scripting]]
   * [[Configuration]]
   * [[Addons]]
+  * [[Debugging]]
