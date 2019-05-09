@@ -10,4 +10,4 @@ Todo
 
 ### cosmonium.prc
 
-Todo
+This file is optional and is used only to change the configuration of the Panda3D engine, either for debugging or to adapt to a specific hardware.
