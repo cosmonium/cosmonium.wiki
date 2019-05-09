@@ -11,3 +11,5 @@ Todo
 ### cosmonium.prc
 
 This file is optional and is used only to change the configuration of the Panda3D engine, either for debugging or to adapt to a specific hardware.
+
+The list of all the configuration variables for Panda3D is available here : https://www.panda3d.org/manual/?title=List_of_All_Config_Variables
