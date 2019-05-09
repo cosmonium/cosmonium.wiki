@@ -18,3 +18,16 @@ Cosmonium requires Panda3D version 1.10.2 or greater, you can install it manuall
 ## Install extra data
 
 Todo
+
+## Launch from source
+
+Using Cosmonium data :
+
+    cd cosmonium
+    ./main.py
+
+Using Celestia data :
+
+    cd cosmonium
+    ./main.py --celestia
+
