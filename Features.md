@@ -1,4 +1,4 @@
-## Cosmonium features
+## Technical features
 
 ### Shapes
 
@@ -13,10 +13,12 @@ Supported mesh format: 3DS, OBJ, PLY, DAE, Blend,...  See assimp [documentation]
 ### Textures
 
 * Simple texture supported format : PNG, JPEG, DDS, BMP, ...
-* Celestia virtual textures CTX
+* Celestia virtual textures (CTX)
 * Space Engine textures
 
 ### Heightmap
+
+Todo
 
 ### Orbits
 
@@ -49,7 +51,12 @@ Supported mesh format: 3DS, OBJ, PLY, DAE, Blend,...  See assimp [documentation]
 
 ### Orbits
 
+Todo
+
 ### Rotations
+
+Todo
 
 ### Reference frames
 
+Todo
