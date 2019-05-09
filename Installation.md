@@ -1,8 +1,10 @@
-## From binary
+## Application
 
-Download the package for your platform from https://github.com/cosmonium/cosmonium/releases and extract the content of the package file.
+### From binary
 
-## From source
+Download the package for your platform from [[Download]] and extract the content of the package file.
+
+### From source
 
 1. Clone the repository and the linked repositories :
 
@@ -15,7 +17,7 @@ Cosmonium requires Panda3D version 1.10.2 or greater, you can install it manuall
     cd cosmonium
     pip install -r requirements.txt
 
-## Install extra data
+## Extra textures
 
 Todo
 
