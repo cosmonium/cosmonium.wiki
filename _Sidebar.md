@@ -8,4 +8,5 @@
   * [[Control]]
   * [[Data|Cosmonium data]]
   * [[Scripting]]
+  * [[Configuration]]
   * [[Addons]]
