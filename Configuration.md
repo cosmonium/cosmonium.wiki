@@ -1,0 +1,13 @@
+Cosmonium uses several configuration files to load the data and configure the application. These files are stored in the application data directory of the user.
+
+* On **Windows** : C:\\Users\\\<username>\\AppData\\Local\\cosmonium
+* On **Linux** : ~/.config/cosmonium
+* On **MacOS** : ~/Library/Preferences/cosmonium
+
+### config.yaml
+
+Todo
+
+### cosmonium.prc
+
+Todo
