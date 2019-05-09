@@ -1,19 +1,10 @@
-## Cosmonium
+## Binaries
 
-The latest version can be retrieved from GitHub :
+* Windows : Todo
+* MacOS : Todo
+* Linux : Todo
 
-    git clone --recursive https://github.com/cosmonium/cosmonium.git
+## Extra textures
 
-## Cosmonium data
-
-### Main
-
-Todo
-
-### SD
-
-Todo
-
-### HD
-
-Todo
+* HD : Todo
+* UHD : Todo
