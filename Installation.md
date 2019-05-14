@@ -12,7 +12,7 @@ Download the package for your platform from [[Download]] and extract the content
 
 1. Install dependencies :
 
-Cosmonium requires Panda3D version 1.10.2 or greater, you can install it manually or use pip :
+Cosmonium requires Panda3D version 1.10.3 or greater, you can install it manually or use pip :
 
     cd cosmonium
     pip install -r requirements.txt
@@ -28,8 +28,24 @@ Using Cosmonium data :
     cd cosmonium
     ./main.py
 
-Using Celestia data :
+The optional parameters are :
 
-    cd cosmonium
-    ./main.py --celestia
+<pre>
+usage: main.py [-h] [--celestia [CELESTIA]] [--common COMMON] [--main MAIN]
+               [--default DEFAULT] [--extra EXTRA [EXTRA ...]]
+               [script]
+
+positional arguments:
+  script                CEL script to run at start up
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --celestia [CELESTIA]
+                        Load data from Celestia
+  --common COMMON       Path to the file with the basic common configuration
+  --main MAIN           Path to the file with the universe configuration
+  --default DEFAULT     Default body to show when there is no start up script
+  --extra EXTRA [EXTRA ...]
+                        Extra configuration files or directories to load
+</pre>
 
