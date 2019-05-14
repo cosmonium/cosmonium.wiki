@@ -39,3 +39,9 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 Cosmonium uses several third-party libraries which are subject to their own licenses,  see [Third-Party.md](Third-Party.md) for the complete list.
 
 Cosmonium data (textures, models, orbital elements,..) come from many sources. Their respective copyright holder, license and reference are available in the info panel of the displayed object and in the related yaml file.
+
+## Powered by
+
+![Python](https://github.com/cosmonium/cosmonium/wiki/images/python-powered-w-200x80.png)
+
+![Panda3D](https://github.com/cosmonium/cosmonium/wiki/images/panda3d-200.png)
