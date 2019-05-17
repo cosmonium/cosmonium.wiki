@@ -2,7 +2,7 @@
 
 ### Rings of Saturn
 
-[![Rings of saturn](../screenshots/Saturn+Rings.png)](../screenshots/Saturn+Rings.png)
+[![Rings of saturn](screenshots/Saturn+Rings.png)](screenshots/Saturn+Rings.png)
 
 ### Pan in the rings of Saturn
 
