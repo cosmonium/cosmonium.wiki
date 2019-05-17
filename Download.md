@@ -8,5 +8,5 @@
 
 ## Extra textures
 
-* HD : Todo
-* UHD : Todo
+* HD : [cosmonium-hd.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.0/cosmonium-hd.zip)
+* UHD : [cosmonium-uhd.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.0/cosmonium-uhd.zip)
