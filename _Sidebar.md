@@ -3,6 +3,7 @@
 * [[Download]]
 * [[Installation]]
 * [[Screenshots]]
+* [[Changelog]]
 * Documentation
   * [[First steps]]
   * [[Control]]
