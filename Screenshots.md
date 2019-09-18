@@ -38,6 +38,8 @@
 
 [![Gas Giant](screenshots/Gas%20Giant%20Procedural.png)](screenshots/Gas%20Giant%20Procedural.png)
 
+CEL reference: cel://Follow/Gas Demo/2019-09-18T18:21:36.03296?x=gMVG2WIgufr//////////w&y=AAAAAACgBhdsP1IFAw&z=AAAAAACAAWe44a73Bg&ow=0.5983214919423803&ox=0.125138248328742&oy=0.7774535430945612&oz=0.1480466123042729&select=Gas%20Demo&fov=39.999996185302734&ts=1&ltd=0&p=0&rf=20&lm=0&tsrc=0&ver=3
+
 ## Annotations
 
 ### Orbits
