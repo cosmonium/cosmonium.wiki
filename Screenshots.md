@@ -68,6 +68,10 @@ CEL reference: cel://Follow/Gas Demo/2019-09-18T18:21:36.03296?x=gMVG2WIgufr////
 
 [![Orbits](screenshots/Alpha%20Centauri.png)](screenshots/Alpha%20Centauri.png)
 
+Cel reference : cel://Follow/ALF Cen/2019-09-23T21:15:10.31995?x=AAAAAHxWWAqo8eb//////w&y=AAAAAA7OpxZgotL//////w&z=AAAAAOJ0fMZVhyo&ow=-0.584378557142&ox=-0.767637739821&oy=0.259026447029&oz=-0.0462525901328&select=ALF%20Cen&fov=40.0&ts=1&ltd=0&p=0&rf=3973047&lm=1&tsrc=0&ver=3
+
 ### Names and constellations
 
 [![Names and constellations](screenshots/Annotations.png)](screenshots/Annotations.png)
+
+Cel reference : cel://Follow/Sun:Earth/2019-09-23T21:18:26.08766?x=kE5UQNDijwE&y=xDVnjOsXVw&z=ENSYU4ehhv7//////////w&ow=0.588064811505&ox=0.023113278751&oy=-0.807837527301&oz=-0.0323122778416&select=Sun:Earth&fov=40.0&ts=1&ltd=0&p=0&rf=12369823&lm=2059&tsrc=0&ver=3
