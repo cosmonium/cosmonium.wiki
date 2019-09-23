@@ -34,6 +34,8 @@ Cel reference : cel://Follow/Sun:Mars:Phobos/2019-09-12T22:25:29.64118?x=tRmQU4O
 
 [![Solar eclipse](screenshots/Solar%20Eclipse.png)](screenshots/Solar%20Eclipse.png)
 
+Cel reference : cel://Follow/Sun:Earth/2019-07-31T13:47:41.29865?x=8NJT8+vOd////////////w&y=aG5aeBA&z=iC7alUUQUv///////////w&ow=0.32329377232&ox=0.12310192209&oy=0.937296222843&oz=-0.0424599128764&select=Sun:Earth&fov=40.0&ts=500.0&ltd=0&p=1&rf=3973015&lm=0&tsrc=0&ver=3
+
 ### ISS over the Earth
 
 [![ISS over the Earth](screenshots/ISS.png)](screenshots/ISS.png)
