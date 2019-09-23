@@ -48,14 +48,15 @@ Cel reference : cel://Follow/Sun:Earth/2019-07-31T13:47:41.29865?x=8NJT8+vOd////
 
 Cel reference : cel://Freeflight/2019-09-23T21:07:33.01798?x=ln7j38W9AQ&y=AAAAAADAoBRsP1IFAw&z=AAAAAABAeWi44a73Bg&ow=-0.134731886281&ox=0.755153791214&oy=0.0919807278354&oz=0.634924890157&select=Psol:Planet%20Demo&fov=40.0&ts=1&ltd=0&p=0&rf=3973015&lm=0&tsrc=0&ver=3
 
-Cel reference : cel://SyncOrbit/Psol:Planet Demo/2019-09-23T21:09:52.67057?x=oQeHH3pq8P///////////w&y=AAAAAADAqhRsP1IFAw&z=AAAAAACAhWi44a73Bg&ow=0.374274687099&ox=-0.890404811985&oy=0.10924164666&oz=-0.234870159932&select=Psol:Planet%20Demo&fov=40.0&ts=1&ltd=0&p=0&rf=3973015&lm=0&tsrc=0&ver=3
-
 [![Rocky planet](screenshots/ProcSurface-02.png)](screenshots/ProcSurface-02.png)
-
-Cel reference : cel://SyncOrbit/Psol:Planet Demo/2019-09-23T21:11:13.52598?x=k7WxJ5f7+////////////w&y=AAAAAADApBRsP1IFAw&z=AAAAAADAgWi44a73Bg&ow=0.0641944686784&ox=-0.181907550806&oy=-0.25822330521&oz=-0.946630570919&select=Psol:Planet%20Demo&fov=40.0&ts=1&ltd=0&p=0&rf=3973015&lm=0&tsrc=0&ver=3
 
 [![Rocky planet](screenshots/ProcSurface-03.png)](screenshots/ProcSurface-03.png)
 
+Cel reference : cel://SyncOrbit/Psol:Planet Demo/2019-09-23T21:11:13.52598?x=k7WxJ5f7+////////////w&y=AAAAAADApBRsP1IFAw&z=AAAAAADAgWi44a73Bg&ow=0.0641944686784&ox=-0.181907550806&oy=-0.25822330521&oz=-0.946630570919&select=Psol:Planet%20Demo&fov=40.0&ts=1&ltd=0&p=0&rf=3973015&lm=0&tsrc=0&ver=3
+
+[![Rocky planet](screenshots/ProcSurface-04.png)](screenshots/ProcSurface-04.png)
+
+Cel reference : cel://SyncOrbit/Psol:Planet Demo/2019-09-23T21:09:52.67057?x=oQeHH3pq8P///////////w&y=AAAAAADAqhRsP1IFAw&z=AAAAAACAhWi44a73Bg&ow=0.374274687099&ox=-0.890404811985&oy=0.10924164666&oz=-0.234870159932&select=Psol:Planet%20Demo&fov=40.0&ts=1&ltd=0&p=0&rf=3973015&lm=0&tsrc=0&ver=3
 ### Gas Giant
 
 [![Gas Giant](screenshots/Gas%20Giant%20Procedural.png)](screenshots/Gas%20Giant%20Procedural.png)
