@@ -30,6 +30,10 @@ Cel reference : cel://Follow/Sun:Earth:Moon/2019-09-12T22:25:29.64118?x=iGvVbmmg
 
 Cel reference : cel://Follow/Sun:Mars:Phobos/2019-09-12T22:25:29.64118?x=tRmQU4Oo/v///////////w&y=m36mgIUV&z=u7EPvDSD/////////////w&ow=0.544543220885&ox=0.307281699017&oy=0.758960363698&oz=-0.181741036568&select=Sun:Mars:Phobos&fov=40.0&ts=1.0&ltd=0&p=1&rf=3973015&lm=0&tsrc=0&ver=3
 
+### Solar eclipse
+
+[![Solar eclipse](screenshots/Solar%20Eclipse.png)](screenshots/Solar%20Eclipse.png)
+
 ### ISS over the Earth
 
 [![ISS over the Earth](screenshots/ISS.png)](screenshots/ISS.png)
