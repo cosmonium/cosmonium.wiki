@@ -1,8 +1,8 @@
 * [[Home]]
+* [[Screenshots]]
 * [[Features]]
 * [[Download]]
 * [[Installation]]
-* [[Screenshots]]
 * [[Changelog]]
 * Documentation
   * [[First steps]]
