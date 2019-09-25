@@ -12,18 +12,24 @@ Download the package for your platform from [[Download]] and extract the content
 
 1. Install dependencies :
 
-Cosmonium requires Panda3D version 1.10.3 or greater, you can install it manually or use pip :
+Cosmonium requires the following dependencies Panda3D, numpy and pywin32 (Windows only). You can install them easily using pip:
 
     cd cosmonium
     pip install -r requirements.txt
 
 ## Extra textures
 
-Todo
+Download the HD (and optionally the UHD) package from [[Download]] and extract the content of the package file directly in the cosmonium directory.
 
-## Launch from source
+## Usage
 
-Using Cosmonium data :
+### From binaries
+
+    On Windows : enter the cosmonium directory and open cosmonium.exe
+    On MacOs : enter the cosmonium directory and open cosmonium.app
+    On Linux : enter the cosmonium directory and execute cosmonium
+
+### From source
 
     cd cosmonium
     ./main.py
@@ -33,10 +39,11 @@ The optional parameters are :
 <pre>
 usage: main.py [-h] [--celestia [CELESTIA]] [--common COMMON] [--main MAIN]
                [--default DEFAULT] [--extra EXTRA [EXTRA ...]]
-               [script]
+               [script|url]
 
 positional arguments:
   script                CEL script to run at start up
+  url                   cel:// URL to open at start up
 
 optional arguments:
   -h, --help            show this help message and exit
