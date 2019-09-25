@@ -1,62 +1,49 @@
-## Technical features
+## Application
 
-### Shapes
+### Navigation
 
-|Shape|Simple|Patched|Displacement|
-|-----|:----:|:-----:|:----------:|
-|UVSphere|Y|Y|Y|
-|IcoSphere|Y||Y|
-|Deformed cube|Y|Y|Y|
-|Mesh|Y|||
+Cosmonium supports the following navigation mode :
+* Free flight
+* Follow body
+* Synchronous orbit
+* Body tracking
 
-Supported mesh format: 3DS, OBJ, PLY, DAE, Blend,...  See assimp [documentation](https://github.com/assimp/assimp/blob/master/Readme.md) for the full list.
+### Annotations and information
+
+Cosmonium can show the following annotations on the displayed bodies :
+* Orbit
+* Rotation axis
+* Reference frame
+
+It also supports the following grids and guides :
+* Constellation and constellation boundaries
+* Constellation asterisms
+* Equatorial grid
+* Ecliptic grid
+
+### Ephemeris
+
+Cosmonium only supports keplerian orbits and uniform rotations. Support for more precise orbits and rotations will be added later.
+
+### Lighting ande scattering models
+
+* Lambert-Blinn-Phong
+* Lunar Lambert
+* Oren Nayar
+* O'Neil atmospheric scattering
+* Celestia atmospheric scattering
+
 ### Textures
 
-* Simple texture supported format : PNG, JPEG, DDS, BMP, ...
+* Texture supported format : PNG, JPEG, DDS, BMP, ...
+* Surface map, Normal map, specular map, night map
 * Celestia virtual textures (CTX)
 * Space Engine textures
 
-### Heightmap
-
-Todo
-
-### Orbits
-
-* Fixed position
-* Circular orbit
-* Elliptical orbit
-
-### Rotations
-
-* Fixed rotation
-* Uniform rotation
-
-## Feature parity with Celestia
-
 ### Shapes
 
-* Sphere : OK
-* CMOD : Not supported
-* CMS : Not supported
+* Spheres : UV sphere, normalized cube, spherified cube, icosphere, ...
+* Meshes : 3DS, OBJ, PLY, DAE, Blend,...  See assimp [documentation](https://github.com/assimp/assimp/blob/master/Readme.md) for the full list.
+* Galaxies : Spiral, lenticular, irregular
 
-### Textures
-
-* Simple textures : OK
-* Virtual textures : 90 % (BaseSplit not supported)
-* Normal Map : OK
-* Bump Map : Not supported
-* Night Map : OK
-* Specular Map : OK
-* Overlays : Not supported
-
-### Orbits
-
-Todo
-
-### Rotations
-
-Todo
-
-### Reference frames
-
-Todo
+Note: CMOD meshes are not supported yet.
