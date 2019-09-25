@@ -30,7 +30,7 @@ Cosmonium is still in its infancy, but it is already usable to explore the plane
 
 ## License 
 
-Cosmonium is (C) 2018-2019 LD. 
+Cosmonium is (C) 2018-2019 Laurent Deru.
 
 This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.
 
