@@ -28,8 +28,8 @@ Cosmonium only supports keplerian orbits and uniform rotations. Support for more
 ### Lighting ande scattering models
 
 * Lambert-Blinn-Phong
-* Lunar Lambert
-* Oren Nayar
+* Lunar-Lambert
+* Oren-Nayar
 * O'Neil atmospheric scattering
 * Celestia atmospheric scattering
 
@@ -39,6 +39,7 @@ Cosmonium only supports keplerian orbits and uniform rotations. Support for more
 * Surface map, Normal map, specular map, night map
 * Celestia virtual textures (CTX)
 * Space Engine textures
+* sRGB automatic convertion
 
 ### Shapes
 
@@ -47,3 +48,25 @@ Cosmonium only supports keplerian orbits and uniform rotations. Support for more
 * Galaxies : Spiral, lenticular, irregular
 
 Note: CMOD meshes are not supported yet.
+
+### Heightmap
+
+Cosmonium support procedural generation of heightmap using noise functions : 
+
+* Perlin noise
+* Simplex noise
+* FBM
+* Domain warp
+* Worley noise
+* ...
+
+### Detail map
+
+Detail map can be controled using :
+
+* Terrain height
+* Terrain slope
+* Biome value
+* ...
+
+
