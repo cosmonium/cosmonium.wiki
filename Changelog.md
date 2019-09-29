@@ -10,6 +10,7 @@
 * Add menubar
 * Add neighbor patch level adaptation to spherical shapes
 * Add skirts to patches and tiles
+* Improve OpenGL capabilities detection
 * Improve octree performance
 * Add more noise functions (Voronoi, const, 
 * Use both vertex size and texture size for LOD control
