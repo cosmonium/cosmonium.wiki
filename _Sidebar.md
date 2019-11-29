@@ -4,6 +4,7 @@
 * [[Download]]
 * [[Installation]]
 * [[Changelog]]
+* [[Roadmap]]
 * Documentation
   * [[First steps]]
   * [[Control]]
