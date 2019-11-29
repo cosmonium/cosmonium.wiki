@@ -8,6 +8,8 @@ Cosmonium is in heavy development, to give an idea about what I'm working on and
 * Add the major asteroids and TNOs objects (done)
 * Add internal browser to display body info (almost done)
 * Add glTF support (done)
+* Add parabolic and hyperbolic orbits support (done)
+* ... 
 
 ### v0.2.0
 
