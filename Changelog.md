@@ -1,3 +1,83 @@
+## Version 0.1.2 (Ongoing)
+
+### Features
+
+* PBR rendering
+* Integrated Chromium browser
+* Replace PyYAML by ruamel.yaml
+* Optional C code for octree traversal and orbit calculation
+* Texture array support
+* Stereoscopic rendering support (Side by side, Red-Cyan, ...)
+* Procedural rings generation
+* Parabolic and hyperbolic orbits support
+* glTF model support
+* Preferences panel
+* Improve specular reflections
+* New noise functions
+    * Spiral noise
+    * Sincos noise
+    * Rotation noise
+    * IQ gradient noise
+    * Min, max, exp, ...
+    * Rotate
+* Body parameters editor
+    * Orbit
+    * Rotation
+    * Shape
+    * Atmosphere
+    * Noise parameters
+    * Shadows
+    * Galaxy parameters
+* Improve galaxy rendering
+* Point object picking
+* Improve point rendering
+* Improve addon loading
+* Support texture based heightmap
+* Add surface reference frame
+* Shadow for non-spherical bodies
+* Emissive texture support
+* Add body controller support
+* Add Python body plugin support
+* Add ship and cockpit
+* Add new camera mode : follow and look-around
+* Improve shadows rendering (Snap camera, PCF kernel, adaptive bias)
+* Add 32-bits builds
+* Add O'Neil scattering with lookup table and add basic extinction support
+* Apply atmospheric scattering on object inside the atmosphere
+* Apply atmospheric extinction on object behind the atmosphere
+* Prepare Bullet Physics support
+* Add volumetric and SDF raymarching engines
+* Add internationalization support and French translation
+
+### Astro
+
+* Add missing irregular moons
+* Add interstellar bodies
+* Improve effective temperature calculation
+* Add Sersic profile parameter for galaxies
+* Add lost moon category
+* Star catalogue redone using SIMBAD
+* Add basic atmospheres to Mars, Jupiter and Saturn
+* Correct various parameters
+
+### Bugfixes
+
+* Many crash fixes
+* Reduce z-fighting issues
+* Fix various rendering issues
+* Don't use setTextColor()
+* Fix alpha blending
+* Point colors are now in sRGB
+* Fix various label related bugs
+* Fix bugs in terrain quadtree
+* Workarounds for video synching on Linux
+* Fix various tangent and binormal calculations
+
+### Debug
+
+* Add patch boundaries display
+* Add shader debug options
+
 ## Version 0.1.1
 
 ### Features

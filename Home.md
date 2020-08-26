@@ -1,12 +1,12 @@
 ![Cosmonium](https://github.com/cosmonium/cosmonium/wiki/images/cosmonium.png)
 
-Cosmonium is a 3D astronomy and space exploration program. With Cosmonium you can navigate in our solar system and discover all the planets and their moons. You can also visits the neighboring stars and discover the true size of our galaxy and the Universe.
+Cosmonium is a 3D astronomy and space exploration program. With Cosmonium you can navigate in our solar system and discover all the planets and their moons. You can also visit the neighboring stars and discover the true size of our galaxy and the Universe.
 
-Cosmonium also supports (or will support) the creation of fictional planets and stellar system using procedural generation.
+Cosmonium supports (or will support) the creation of fictional planets and stellar system using procedural generation.
 
 ## Requirements
 
-Cosmonium runs on Windows, Linux or MacOS machine with a graphic card supporting OpenGL 3.0 or better (OpenGL 4.5 is recommended) and at least 512MB of disk (up to 4GB if the HD and UHD textures are installed).
+Cosmonium runs on Windows (Vista or above), Linux (CentOS 5, Ubuntu 14 or above) or MacOS (mac0S 10..9 or above) with a graphic card supporting OpenGL 2.1 or better (OpenGL 4.5 is recommended) and at least 512MB of disk (up to 4GB if the HD and UHD textures are installed).
 
 ## Installation 
 
@@ -30,7 +30,7 @@ Cosmonium is still in its infancy, but it is already usable to explore the plane
 
 ## License 
 
-Cosmonium is (C) 2018-2019 Laurent Deru.
+Cosmonium is (C) 2018-2020 Laurent Deru.
 
 This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 3 of the License, or (at your option) any later version.
 

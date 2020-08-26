@@ -5,6 +5,7 @@ Rings object is similar to the surface object but with much more limited paramet
 * **inner-radius**: Radius of the inner side of the rings, mandatory, in Kilometres.
 * **outer-radius**: Radius of the outer side of the rings, mandatory, in Kilometres.
 * **appearance**: Appearance of the rings, mandatory.
+* **lighting-model**: Lighting model used to render the rings, optional.
 * **source**: Source of the ring assets, optional
 
 ### Example

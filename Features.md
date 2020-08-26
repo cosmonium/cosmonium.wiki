@@ -30,13 +30,14 @@ Cosmonium only supports keplerian orbits and uniform rotations. Support for more
 * Lambert-Blinn-Phong
 * Lunar-Lambert
 * Oren-Nayar
-* O'Neil atmospheric scattering
+* PBR (glTF model)
+* O'Neil atmospheric scattering (Simple and advanced)
 * Celestia atmospheric scattering
 
 ### Textures
 
 * Texture supported format : PNG, JPEG, DDS, BMP, ...
-* Surface map, Normal map, specular map, night map
+* Surface map, Normal map, specular map, night map, occlusion map, emission map, roughness map, ...
 * Celestia virtual textures (CTX)
 * Space Engine textures
 * sRGB automatic convertion
@@ -44,8 +45,9 @@ Cosmonium only supports keplerian orbits and uniform rotations. Support for more
 ### Shapes
 
 * Spheres : UV sphere, normalized cube, spherified cube, icosphere, ...
-* Meshes : 3DS, OBJ, PLY, DAE, Blend,...  See assimp [documentation](https://github.com/assimp/assimp/blob/master/Readme.md) for the full list.
+* Meshes : glTF, 3DS, OBJ, PLY, DAE, Blend,...  See assimp [documentation](https://github.com/assimp/assimp/blob/master/Readme.md) for the full list.
 * Galaxies : Spiral, lenticular, irregular
+* Raymarched : SDF objects, Volumetric shapes, ...
 
 Note: CMOD meshes are not supported yet.
 

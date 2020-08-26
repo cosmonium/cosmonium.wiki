@@ -1,8 +1,17 @@
-Cosmonium can run scripts to automate navigation and perform space tours. Currently only Celestia CEL language is supported.
+Cosmonium can run scripts to control bodies, automate navigation or perform space tours. Currently there are only two way to do this :
 
-## CEL Scripting
+* Python plugins
+* Celestia CEL scripting language.
+
+## Python plugins
+
+Todo
+
+## CEL Scripting Language
 
 #### Introduction
+
+CEL Script can only be used to control the navigation and the parameters of Cosmonium.
 
 A CEL Script is text file containing a list of sequential commands. The script must start with an open bracket **{** and end with a closing bracket **}**
 
@@ -22,6 +31,8 @@ All the commands have the following format :
 ```
 
 ### List of commands
+
+Currently, only a subset of the CEL commands are supported.
 
 Todo
 

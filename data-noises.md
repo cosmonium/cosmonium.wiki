@@ -10,6 +10,20 @@ Noise sources are function that generate noise values, they don't take another n
 * **stegu:perlin** : 3D perlin noise from Stefan Gustavson's WEBGL Noise Lib
 * **iq:perlin** : 3D perlin noise from Inigo Quilez
 
+### Cellular noise
+
+* **gpunoise:cellular** : 3D cellular noise from Brian Sharpe's GPU Noise Lib
+* **stegu:cellular** : 3D cellular noise from Stefan Gustavson's WEBGL Noise Lib
+* **stegu:cellulardiff** : 3D cellular differential noise from Stefan Gustavson's WEBGL Noise Lib
+
+### Gradient noise
+
+* **iq:gradient** : 3D gradient noise from Inigo Quilez
+
+### Sincos noise
+
+* **sincos** : Sincos noise
+
 ### Constant noise
 
 Constant noise is created from a float value.
@@ -257,6 +271,28 @@ noise:
     gain: 0.7
 ```
 
+### Spiral Noise
+
+#### Parameters
+
+* **type**: *spiral*
+* **noise**: Noise source
+* **octaves**: Number of octaves, optional, default value is 8.
+* **frequency**: Fractal frequency, optional.
+* **lacunarity**: Lacunarity between each octaves, optional, default value is 2.0
+* **gain**: Amplitude gain, optional, default value is 0.5
+* **nudge**: Spiral coefficient. 
+
+#### Example
+
+```yaml
+noise:
+    type: spiral
+    noise: perlin
+    octaves: 12
+    nudge: 0.7175
+```
+
 ### Domain Warping Noise
 
 #### Parameters
@@ -275,4 +311,24 @@ warp:
         type: fbm
         noise: perlin
     strength: 2.0
+```
+
+### Rotate Noise
+
+#### Parameters
+
+* **type**: *rot*
+* **noise**: Noise source
+* **angle**: Rotation angle, can be any function. 
+* **axis**: Rotation axis, currently only 'x', 'y' or 'z' is supported. Default is 'x'
+
+#### Example
+
+```yaml
+rot:
+    noise: perlin
+    angle:
+        type: fbm
+        noise: perlin
+    axis: y
 ```
