@@ -72,5 +72,5 @@ spacecraft:
         ascending-node: 51.0100
         arg-of-periapsis: 27.0378
         mean-anomaly: 333.0836
-        frame: Equatorial
+        frame: mean-quatorial
 ```

@@ -45,7 +45,7 @@ A limited number of object can be used by other object using their registered na
     name: unknown
     category: uniform
     type: uniform
-    frame: equatorial
+    frame: mean-equatorial
 
 - planet:
     rotation: unknown

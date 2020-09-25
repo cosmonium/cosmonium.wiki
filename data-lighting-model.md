@@ -31,3 +31,17 @@ Parameters in appearance:
 Flat shading for emissive objects.
 
 * **type** : *flat*
+
+## PBR
+
+Physically based rendering shader, follows glTF specification.
+
+* **type** : *pbr*
+
+## Custom
+
+Custom shader code.
+
+* **type** : *custom*
+
+See custom shader modules for the parameters.

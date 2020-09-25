@@ -8,14 +8,22 @@ The textures appearance is used to apply textures as is on the shape to alter it
 
 * **type**: *textures*, optional.
 * **texture**: Source for the albedo (visible) map, optional. If specular-color is specified, the alpha channel is the specular mask.
-* **night-texture**: Source for the night emission map, optional.
-* **normalmap**: Source for the normal map, optional.
-* **specularmap**: Source for the specular map, optional, ignored if specular-color is not specified.
-* **transparency**: *true* if the object has transparency, optional.
+* **diffuse-color**: Color (4 components) scale applied on the surface if no texture is defined, optional.
+* **tint**: Color (4 components) scale applied on the surface texture, optional.
+* **roughness**: Roughness parameter of the surface, optional, default value is 0.0. The interpretation of the parameter is linked to the lighting model used. 
+* **backlit**: Percentage of the light diffused through the body, optional, default value is null.
+* **emission-texture**: Source for the emission map, optional.
+* **emission-color**: Color (4 components) scale applied on the surface if no texture is defined, optional.
+* **night-texture**: Source for the night emission map, optional. The night texture is disabled on the illuminated side of the body, also the value is multiplied by the nightscale parameter.
+* **nightscale**: Factor used to dim the night texture, optional, default value is 0.02.
+* **transparency**: *true* if the object has transparency, optional, default value is *false*.
 * **transparency-level**: Alpha value below which the pixels are discarded, optional, default value is 0.
 * **transparency-blend**: Blending mode in case of transparency, 0: None, 1: Alpha, 2: PremultipliedAlpha, 3: Additive, 4: AlphaAdditive, optional, default value is 1 (Alpha)
-* **specular-color**: Color (4 components) of the specular reflection, optional, default is None.
+* **normalmap**: Source for the normal map, optional.
+* **specular-color**: Color (4 components) of the specular reflection, optional, default is null.
+* **specularmap**: Source for the specular map, optional, ignored if specular-color is not specified.
 * **shininess**: Specular power of the specular reflexion, optional, default value is 1.
+* **backlit**: Percentage of the light diffused through the body, optional, default value is null.
 
 ### Textures source
 

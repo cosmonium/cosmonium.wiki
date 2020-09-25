@@ -1,21 +1,32 @@
-The orbit object defines the displacement (or the absence of displacement) of the body around its parent. Currently only fixe position orbit and keplerian orbits are supported.
+The orbit object defines the displacement (or the absence of displacement) of a body around its parent. Currently only fixed position orbit and keplerian orbits are supported.
 
 ## Fixed Orbit
 
 A fixed orbit is used to place a body at a fixed position relative to the reference frame, this is mainly used to place fixed stars and systems.
 
-### Parameters
+There are two ways to specify a fixed orbit, spherical coordinates or rectangular coordinates.
+
+### Spherical coordinates parameters
 
 * **type**: *fixed*
-* **ra**: Right ascension, mandatory.
+* **ra**: The right ascension of the object relative to the reference frame, mandatory.
 * **ra-units**: Right ascension units, optional, default is **deg**.
-* **de**: Declination, mandatory.
+* **de**: The declination of the object relative to the reference frame, mandatory.
 * **de-units**: Declination units, optional, default is **deg**.
-* **distance**: Distance to the parent origin, mandatory.
+* **distance**: Distance to the reference frame origin, mandatory.
 * **distance-units**: Distance units, optional, default is **pc**.
 * **frame**: Reference frame, optional, default is **J2000Equatorial**. 
 
+### Rectangular coordinates parameters
+
+* **type**: *fixed*
+* **position**: The position of the object relative to the reference frame, mandatory.
+* **global**: The position is to be stored in the global part of the position object, optional, default value is **true**.
+* **frame**: Reference frame, optional, default is **J2000Ecliptic**. 
+
 ### Example
+
+Spherical coordinates :
 
 ```yaml
 - star:
@@ -28,7 +39,43 @@ A fixed orbit is used to place a body at a fixed position relative to the refere
         distance-units: pc
 ```
 
+Rectangular coordinates :
+
+```yaml
+  - star:
+      name: ["ADS 102 A", "WDS J00093+7943A", "CCDM J00093+7943A"]
+      orbit:
+          type: fixed
+          global: False
+          position: [1.21673e+09, 8.14004e+08, -6.01314e+08]
+      magnitude: 1.00404
+      spectral-type: 'A6IV'
+```
+
+## Global fixed orbit
+
+A global fixed orbit is used to place a body at a fixed position relative to the reference frame, this is mainly used to place fixed stars and systems.
+
+### Parameters
+
+* **type**: *global*
+* **position**: The position of the object relative to the reference frame, mandatory.
+* **position-units**: The units of the position, optional, default value is **pc**.
+* **frame**: Reference frame, optional, default is **J2000Ecliptic**. 
+
+### Example
+
+```yaml
+- orbit:
+    type: global
+    category: manual
+    position: [0, 0, 0]
+    frame: J2000Ecliptic
+```
+
 ## Elliptical orbit
+
+Elliptical orbit are simple keplerian orbits
 
 ### Parameters
 
@@ -39,15 +86,15 @@ A fixed orbit is used to place a body at a fixed position relative to the refere
 * **pericenter-distance-units**: Pericenter distance units, default **AU**.
 * **period**: Orbit period, mandatory, unless radial speed is specified.
 * **period-units**: Period units, optional, default is **Year**.
-* **radial-speed**: Orbit radial speed, optional, unless period is not specified.
 * **eccentricity**: Orbit eccentricity, optional, default is 0. Cannot be equal or greater than 1.
 * **inclination**: Orbit plane inclination in degrees, optional, default is 0.
 * **ascending-node**: Orbit ascending node in degrees, optional, default is 0.
 * **arg-of-periapsis**: Orbit argument of periapsis in degrees, optional, default is 0.
 * **long-of-pericenter**: Orbit longitude of pericenter in degrees, optional, default is 0, ignored if argument of periapsis is specified.
 * **mean-anomaly**: Orbit mean anomaly in degrees, optional, default is 0.
+* **time-of-perihelion**: Time of perihelion in julian days, optional, default is 0.
 * **mean-longitude**: Orbit mean longitude in degrees, optional, default is 0, ignored if mean-anomaly is specified.
-* **epoch**: Epoch of the orbit parameters, optional, default is **J2000.0**.
+* **epoch**: Epoch of the orbit parameters in julian days, optional, default is **J2000.0**.
 * **frame**: Reference frame of the orbit, optional, default is **J2000Ecliptic**.
 
 ### Example
@@ -67,5 +114,5 @@ spacecraft:
         ascending-node: 307.6103
         arg-of-periapsis: 201.3746
         mean-anomaly: 158.7348
-        frame: Equatorial
+        frame: mean-quatorial
 ```
