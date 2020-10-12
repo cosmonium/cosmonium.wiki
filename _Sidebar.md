@@ -3,6 +3,7 @@
 * [[Features]]
 * [[Download]]
 * [[Installation]]
+* [[Build]]
 * [[Changelog]]
 * [[Roadmap]]
 * Documentation

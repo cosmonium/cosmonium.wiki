@@ -1,11 +1,11 @@
-## Version 0.1.2 (Ongoing)
+## Version 0.2.0 (Ongoing)
 
 ### Features
 
 * PBR rendering
 * Integrated Chromium browser
 * Replace PyYAML by ruamel.yaml
-* Optional C code for octree traversal and orbit calculation
+* Optional C code for octree traversal, orbits and rotation models
 * Texture array support
 * Stereoscopic rendering support (Side by side, Red-Cyan, ...)
 * Procedural rings generation
@@ -48,11 +48,23 @@
 * Prepare Bullet Physics support
 * Add volumetric and SDF raymarching engines
 * Add internationalization support and French translation
+* Add Set time dialog
+* Add dialog to configure screenshot directory
+* Add dialog to load CEL script
+* Increase supported CEL commands
 
 ### Astro
 
 * Add missing irregular moons
 * Add interstellar bodies
+* Add analytical and semi-analytical orbits :
+    * VSOP87 : Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune
+    * ELP2000-82 : Moon
+    * Dourneau : Saturn major moons
+    * GUST86 : Uranus major moons
+    * HTC20 : Saturn moons Helene, Telesto and Callisto
+    * RCKIN : All known precessing orbits
+* Add WGCCRE 2015 rotation models
 * Improve effective temperature calculation
 * Add Sersic profile parameter for galaxies
 * Add lost moon category
@@ -72,6 +84,8 @@
 * Fix bugs in terrain quadtree
 * Workarounds for video synching on Linux
 * Fix various tangent and binormal calculations
+* Fix orientation of Venus and Uranus
+* Improve oblate planet atmosphere and shadows
 
 ### Debug
 
