@@ -10,15 +10,9 @@ Cosmonium runs on Windows (Vista or above), Linux (CentOS 5, Ubuntu 14 or above)
 
 ## Installation 
 
-Download the package for your platform from the [[Download]] page and extract the package archive file.
+Download the binary package for your platform and the textures packages from the [[Download]] page.
 
-See [[Installation]] to install extra HD and UHD textures or to install from sources.
-
-## Usage
-
-* On Windows : enter the cosmonium directory and open *cosmonium.exe*
-* On MacOs : enter the cosmonium directory and open *cosmonium.app*
-* On Linux : enter the cosmonium directory and execute *cosmonium*
+See [[Build]] to build Cosmonium from sources.
 
 ### User interface
 

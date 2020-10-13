@@ -1,38 +1,26 @@
-## Application
+## Installation
 
-### From binary
+### Windows
 
-Download the package for your platform from [[Download]] and extract the content of the package file.
+Download the installer from [[Download]] and run it.
 
-### From source
+Optionally download the HD (and the UHD) package from [[Download]] and extract the content of the texture packages directly in C:\Program Files\Cosmonium
 
-1. Clone the repository and the linked repositories :
+### Linux
 
-    git clone --recursive https://github.com/cosmonium/cosmonium.git
+Download the archive from [[Download]] and extract it.
 
-1. Install dependencies :
+Optionally download the HD (and the UHD) package from [[Download]] and extract the content of the texture packages directly in the toplevel directory of Cosmonium
 
-Cosmonium requires the following dependencies Panda3D, numpy and pywin32 (Windows only). You can install them easily using pip:
+### macOS
 
-    cd cosmonium
-    pip install -r requirements.txt
+Download the archive from [[Download]] and extract it. Move cosmonium.app into your Applications folder.
 
-## Extra textures
+Optionally download the HD (and the UHD) package from [[Download]]. Right click on cosmonium.app and select "Open package". Extract the content of the texture packages into Resources/
 
-Download the HD (and optionally the UHD) package from [[Download]] and extract the content of the package file directly in the cosmonium directory.
+## Command line
 
-## Usage
-
-### From binaries
-
-    On Windows : enter the cosmonium directory and open cosmonium.exe
-    On MacOs : enter the cosmonium directory and open cosmonium.app
-    On Linux : enter the cosmonium directory and execute cosmonium
-
-### From source
-
-    cd cosmonium
-    ./main.py
+Cosmonium can also be run from the command line.
 
 The optional parameters are :
 
