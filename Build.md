@@ -38,7 +38,7 @@ Download the Panda3D third-party tools from https://www.panda3d.org/download/pan
 
 ### Fetch the source
 
-1. Clone the repository and the linked repositories :
+Clone the repository and the linked repositories :
 
     git clone --recursive https://github.com/cosmonium/cosmonium.git
 
@@ -89,7 +89,7 @@ So, one must either build Panda3D specifically or use a single precision build.
 
 ### Fetch the source
 
-1. Clone the repository and the linked repositories :
+Clone the repository and the linked repositories :
 
     git clone --recursive https://github.com/cosmonium/cosmonium.git
 
@@ -147,7 +147,7 @@ Install Panda3D using the downloaded or build installer
 
 ### Fetch the source
 
-1. Clone the repository and the linked repositories :
+Clone the repository and the linked repositories :
 
     git clone --recursive https://github.com/cosmonium/cosmonium.git
 
