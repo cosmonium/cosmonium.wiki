@@ -8,13 +8,11 @@ The development builds contain the latest features and bugfixes, but some featur
 * **MacOS** : [cosmonium-0.1.2.dev0_macosx_10_9_x86_64.zip](https://github.com/cosmonium/cosmonium/releases/download/latest-macos/cosmonium-0.1.2.dev0_macosx_10_9_x86_64.zip)
 * **Linux** : [cosmonium-0.1.2.dev0_manylinux1_x86_64.tar.gz](https://github.com/cosmonium/cosmonium/releases/download/latest-linux/cosmonium-0.1.2.dev0_manylinux1_x86_64.tar.gz) (64 bits), [cosmonium-0.1.2.dev0_manylinux1_i686.tar.gz](https://github.com/cosmonium/cosmonium/releases/download/latest-linux/cosmonium-0.1.2.dev0_manylinux1_i686.tar.gz) (32 bits)
 
-### Version 0.1.1
+### Version 0.2.0
 
 This is the latest stable version of Cosmonium :
 
-* **Windows** : [cosmonium-0.1.1_win_amd64.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.1/cosmonium-0.1.1_win_amd64.zip)
-* **MacOS** : [cosmonium-0.1.1_macosx_x86_64.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.1/cosmonium-0.1.1_macosx_10_6_x86_64.zip)
-* **Linux** : [cosmonium-0.1.1_linux_x86_64.tar.gz](https://github.com/cosmonium/cosmonium/releases/download/v0.1.1/cosmonium-0.1.1_manylinux1_x86_64.tar.gz)
+Todo
 
 ## Extra textures
 
@@ -22,6 +20,12 @@ This is the latest stable version of Cosmonium :
 * UHD : [cosmonium-uhd.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.0/cosmonium-uhd.zip)
 
 # Past versions
+
+### Version 0.1.1
+
+* **Windows** : [cosmonium-0.1.1_win_amd64.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.1/cosmonium-0.1.1_win_amd64.zip)
+* **MacOS** : [cosmonium-0.1.1_macosx_x86_64.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.1/cosmonium-0.1.1_macosx_10_6_x86_64.zip)
+* **Linux** : [cosmonium-0.1.1_linux_x86_64.tar.gz](https://github.com/cosmonium/cosmonium/releases/download/v0.1.1/cosmonium-0.1.1_manylinux1_x86_64.tar.gz)
 
 ### Version 0.1.0
 

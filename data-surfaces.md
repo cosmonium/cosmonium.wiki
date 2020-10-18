@@ -9,12 +9,13 @@ A stellar body can have several surfaces which can be selected by the user.
 * **name**: Name of the surface, optional.
 * **category**: Category of the surface, optional.
 * **resolution**: Resolution of the surface texture, optional.
-* **source**: Source of the surface assets, optional.
-* **shape**: Shape of the surface, optional.
-* **heightmap**: Heightmap of the surface, optional.
-* **appearance**: Appearance of the surface, optional.
-* **lighting-model**: Lighting model of the surface, optional.
-* **control**: Heightmap based appearance control, optional.
+* **attribution**: Source of the surface assets, optional.
+* **shape**: Shape of the surface, optional, see the [[shapes|data-shapes.md]] page.
+* **heightmap**: Heightmap of the surface, optional, see the [[heightmap|data-heightmap.md]] page.
+* **appearance**: Appearance of the surface, optional, see the [[appearances|data-appearances.md]] page.
+* **lighting-model**: Lighting model of the surface, optional, see the [[lighting models|data-lighting-model.md]] page.
+* **shader-appearance**: Appearance of the surface if generated in the shader, optional, see the [[raymarching|data-raymarching.md]] page.
+* **control**: Heightmap based appearance control, optional, see the [[texture controls|data-texture-controls.md]] page.
 
 ### Example
 
@@ -27,7 +28,7 @@ A stellar body can have several surfaces which can be selected by the user.
     albedo: 0.071
     surfaces:
      - category: visible
-       source: thomas
+       attribution: thomas
        shape:
          mesh:
            model: phobos-thomas.ply
@@ -36,7 +37,7 @@ A stellar body can have several surfaces which can be selected by the user.
            texture: textures/phobos-bw-stooke.png
          lighting-model: lunar-lambert
      - category: topographic
-        source: thomas
+        attribution: thomas
         appearance:
           texture: phobos-topographic-thomas.jpg
         lighting-model: flat

@@ -1,4 +1,5 @@
-Cosmonium uses several configuration files to load the data and configure the application. These files are stored in the application data directory of the user.
+Cosmonium uses several configuration files to load the data and configure the application.
+These files are stored in the application data directory of the user.
 
 * On **Windows** : C:\\Users\\\<username>\\AppData\\Local\\cosmonium
 * On **Linux** : ~/.config/cosmonium
@@ -29,7 +30,7 @@ Celestia specific :
 
 ### config.yaml
 
-Todo
+This file contains the runtime settings of Cosmonium.
 
 ### cosmonium.prc
 

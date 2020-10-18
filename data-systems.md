@@ -1,10 +1,12 @@
 # Stellar systems
 
-Stellar system are virtual bodies that contain one or more bodies, which can in turn be also stellar systems. They are used to group together all theses bodies, provide common reference frame and provide a local reference point.
+Stellar system are virtual bodies that contain one or more bodies, which can in turn be also stellar systems.
+They are used to group together all theses bodies, provide common reference frame and provide a local reference point.
  
 ## System
 
-System is used for planet systems or solar systems where there is a primary object, the star or the planet, and a collection of satellites (or planets). Several properties of the system will be copied from the primary body, like the albedo color, absolute magnitude, ...
+System is used for planet systems or solar systems where there is a primary object, the star or the planet, and a collection of satellites (or planets).
+Several properties of the system will be copied from the primary body, like the albedo color, absolute magnitude, ...
 
 Usually the orbit of the primary body is set to *fixed* and the actual orbit of the body is configured on the system itself.
 
@@ -12,6 +14,7 @@ Usually the orbit of the primary body is set to *fixed* and the actual orbit of 
 
 * **type**: *system*
 * **name**: list of names of the system,  mandatory. 
+* **star-system**: Set to true if the primary body is a star, optional.
 * **orbit**: orbit of the system, mandatory. 
 * **rotation**: rotation of the system,  mandatory. 
 * **children**: list of the children of the system. The first child is the primary body of the system,  mandatory. 
@@ -40,7 +43,9 @@ system:
 
 ## Barycenter
 
-Barycenter is used to groups several bodies into a system without a defined primary. This is mainly used for multi-star systems. The properties of the barycenter is the addition of the properties of all the children bodies, like the absolute magnitude.
+Barycenter is used to groups several bodies into a system without a defined primary.
+This is mainly used for multi-star systems.
+The properties of the barycenter is the addition of the properties of all the children bodies, like the absolute magnitude.
 
 ### Parameters
 

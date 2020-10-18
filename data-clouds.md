@@ -5,7 +5,7 @@ Clouds object is similar to the surface object but with much more limited parame
 * **shape**: Shape of the clouds layer, optional, default is *patched-sphere*.
 * **appearance** : Appearance of the clouds, optional.
 * **height** : Height of the clouds layer in Kilometre, mandatory
-* **source**: Source of the surface assets, optional.
+* **attribution**: Source of the surface assets, optional.
 
 ### Example
 
@@ -18,5 +18,5 @@ Clouds object is similar to the surface object but with much more limited parame
         texture: textures/earth-clouds-visible-nasa/earth-clouds-visible-nasa.ctx
         transparency: true
       height: 7
-      source: nasa-visible-earth
+      attribution: nasa-visible-earth
 ```

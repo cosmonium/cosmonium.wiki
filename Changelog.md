@@ -1,4 +1,4 @@
-## Version 0.2.0 (Ongoing)
+## Version 0.2.0
 
 ### Features
 
@@ -41,6 +41,7 @@
 * Add ship and cockpit
 * Add new camera mode : follow and look-around
 * Improve shadows rendering (Snap camera, PCF kernel, adaptive bias)
+* +Improve oblate planet shadows and atmosphere
 * Add 32-bits builds
 * Add O'Neil scattering with lookup table and add basic extinction support
 * Apply atmospheric scattering on object inside the atmosphere

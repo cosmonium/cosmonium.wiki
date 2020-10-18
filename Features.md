@@ -57,6 +57,7 @@ Cosmonium support procedural generation of heightmap using noise functions :
 
 * Perlin noise
 * Simplex noise
+* Cellular noise
 * FBM
 * Domain warp
 * Worley noise

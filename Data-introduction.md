@@ -81,15 +81,16 @@ rotation:
 * **hour** : Hour Angle
 * **rad** : Radian
 
-## Source reference
+## Source attribution
 
-All the textures and object shapes come from third party sources and as such must be properly attributed. Data source are used to know the asset author, the copyright, the license and the source of the asset.
+All the textures and object shapes come from third party sources and as such must be properly attributed.
+Data attribution are used to know the asset author, the copyright, the license and the source of the asset.
 
 All references have a unique id which can be used where the asset is actually used.
 
 ### Parameters
 
-**type**: *data-sources*
+**type**: *attributions*
 
 For each entry :
 
@@ -101,7 +102,7 @@ For each entry :
 ### Example
 
 ```yaml
-data-sources:
+attributions:
   stooke:
     name: Phil Stooke
     copyright: Stooke, P., Stooke Small Bodies Maps V3.0. MULTI-SA-MULTI-6-STOOKEMAPS-V3.0. NASA Planetary Data System, 2015.

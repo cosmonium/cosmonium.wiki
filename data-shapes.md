@@ -66,7 +66,7 @@ Mesh shape is used to import more complex shapes like irregular moons, asteroids
     name: Phobos
     surfaces:
     - category: visible
-      source: thomas
+      attribution: thomas
       shape:
           type: mesh
           model: phobos-thomas.ply
@@ -77,3 +77,15 @@ Mesh shape is used to import more complex shapes like irregular moons, asteroids
     orbit: phobos
     rotation: phobos
 ```
+
+## others
+
+#### Raymarching
+
+the raymarching surface is a square billboard always facing the camera.
+#### Parameters
+
+* **type**: *raymarching*
+
+No other parameters
+ 

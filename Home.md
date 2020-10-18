@@ -1,12 +1,16 @@
 ![Cosmonium](https://github.com/cosmonium/cosmonium/wiki/images/cosmonium.png)
 
-Cosmonium is a 3D astronomy and space exploration program. With Cosmonium you can navigate in our solar system and discover all the planets and their moons. You can also visit the neighboring stars and discover the true size of our galaxy and the Universe.
+Cosmonium is a free and open-source 3D astronomy and space exploration program.
+With Cosmonium you can navigate in our solar system and discover all the planets and their moons.
+You can also visit the neighboring stars and discover the true size of our galaxy and the Universe.
 
 Cosmonium supports (or will support) the creation of fictional planets and stellar system using procedural generation.
 
 ## Requirements
 
-Cosmonium runs on Windows (Vista or above), Linux (CentOS 5, Ubuntu 14 or above) or MacOS (mac0S 10..9 or above) with a graphic card supporting OpenGL 2.1 or better (OpenGL 4.5 is recommended) and at least 512MB of disk (up to 4GB if the HD and UHD textures are installed).
+Cosmonium runs on Windows (Vista or above), Linux (CentOS 5, Ubuntu 14 or above) or macOS (mac0S 10..9 or above)
+with a graphic card supporting OpenGL 2.1 or better (OpenGL 4.5 is recommended) and at least 512MB of disk
+(up to 4GB if the HD and UHD textures are installed).
 
 ## Installation 
 
@@ -14,15 +18,17 @@ Download the binary package for your platform and the textures packages from the
 
 See [[Build]] to build Cosmonium from sources.
 
-### User interface
+## User interface
 
-Cosmonium user interface is heavily based on Celestia, most of the command and keyboard shortcuts work the same. Go to [[First steps]] to have an explanation of the basic command or see the [[Control]] page for an exhaustive list.
+Cosmonium user interface is heavily based on Celestia, most of the command and keyboard shortcuts work the same.
+Go to [[First steps]] to have an explanation of the basic command or see the [[Control]] page for an exhaustive list.
 
-### Features
+## Features
 
-Cosmonium is still in its infancy, but it is already usable to explore the planets and the moons of our solar system, all the neighbor or visible stars. See the [[features]] page for a complete list.
+Cosmonium is still in its infancy, but it is already usable to explore the planets and the moons of our solar system,
+all the neighbor or visible stars. See the [[features]] page for a complete list.
 
-## License 
+## License
 
 Cosmonium is (C) 2018-2020 Laurent Deru.
 
