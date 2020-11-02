@@ -4,19 +4,35 @@
 
 Download the installer from [[Download]] and run it.
 
-Optionally download the HD (and the UHD) package from [[Download]] and extract the content of the texture packages directly in C:\Program Files\Cosmonium
+Optionally download the HD (and the UHD) package from [here](https://github.com/cosmonium/cosmonium/wiki/Download#extra-textures) and extract the content of the texture packages directly in C:\Program Files\Cosmonium
 
 ### Linux
 
 Download the archive from [[Download]] and extract it.
 
-Optionally download the HD (and the UHD) package from [[Download]] and extract the content of the texture packages directly in the toplevel directory of Cosmonium
+Optionally download the HD (and the UHD) package from [here](https://github.com/cosmonium/cosmonium/wiki/Download#extra-textures) and extract the content of the texture packages directly in the toplevel directory of Cosmonium
 
 ### macOS
 
 Download the archive from [[Download]] and extract it. Move cosmonium.app into your Applications folder.
 
-Optionally download the HD (and the UHD) package from [[Download]]. Right click on cosmonium.app and select "Open package". Extract the content of the texture packages into Resources/
+Optionally download the HD (and the UHD) package from [here](https://github.com/cosmonium/cosmonium/wiki/Download#extra-textures).
+Right click on cosmonium.app and select "Open package".
+Extract the content of the texture packages into Resources/
+
+## Run
+
+### Windows
+
+Start the Cosmonium application from your app menu.
+
+### Linux
+
+Enter the cosonium folder and run `cosmonium`.
+
+### macOS
+
+Start cosmonium.app from your application folder.
 
 ## Command line
 
