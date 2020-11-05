@@ -9,6 +9,7 @@
 * Documentation
   * [[First steps]]
   * [[Control]]
+  * [[User interface|Screenshots-ui]]
   * [[Data|Cosmonium data]]
   * [[Scripting]]
   * [[Configuration]]

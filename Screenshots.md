@@ -72,13 +72,19 @@ Cel reference : cel://SyncOrbit/Psol:Planet Demo/2019-09-23T21:21:58.52337?x=8AY
 
 CEL reference: cel://Follow/Gas Demo/2019-09-18T18:21:36.03296?x=gMVG2WIgufr//////////w&y=AAAAAACgBhdsP1IFAw&z=AAAAAACAAWe44a73Bg&ow=0.5983214919423803&ox=0.125138248328742&oy=0.7774535430945612&oz=0.1480466123042729&select=Gas%20Demo&fov=39.999996185302734&ts=1&ltd=0&p=0&rf=20&lm=0&tsrc=0&ver=3
 
+### Emissive Nebula
+
+[![Emissive Nebula](screenshots/Emissive%20Nebula.png)](screenshots/Emissive%20Nebula.png)
+
+CEL reference: cel://Follow/Gas Demo/2019-09-18T18:21:36.03296?x=gMVG2WIgufr//////////w&y=AAAAAACgBhdsP1IFAw&z=AAAAAACAAWe44a73Bg&ow=0.5983214919423803&ox=0.125138248328742&oy=0.7774535430945612&oz=0.1480466123042729&select=Gas%20Demo&fov=39.999996185302734&ts=1&ltd=0&p=0&rf=20&lm=0&tsrc=0&ver=3
+
 ## Annotations
 
 ### Orbits
 
 [![Orbits](screenshots/Alpha%20Centauri.png)](screenshots/Alpha%20Centauri.png)
 
-Cel reference : cel://Follow/ALF Cen/2019-09-23T21:15:10.31995?x=AAAAAHxWWAqo8eb//////w&y=AAAAAA7OpxZgotL//////w&z=AAAAAOJ0fMZVhyo&ow=-0.584378557142&ox=-0.767637739821&oy=0.259026447029&oz=-0.0462525901328&select=ALF%20Cen&fov=40.0&ts=1&ltd=0&p=0&rf=3973047&lm=1&tsrc=0&ver=3
+Cel reference : cel://Follow/Emissive Nebula/2020-11-05T18:16:01.68197?x=ADoTcQ1V6fH//////////w&y=Nhkh8DZg/////////////w&z=AHwx+0YzHrD//////////w&ow=0.08715574255115599&ox=5.76457631629168e-12&oy=0.9961946981089372&oz=6.588940504315133e-11&select=Emissive%20Nebula&fov=25.654216303166688&ts=1&ltd=0&p=0&rf=3973015&lm=0&tsrc=0&ver=3
 
 ### Names and constellations
 
