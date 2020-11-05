@@ -46,6 +46,11 @@ Cel reference : cel://Follow/Sun:Earth/1999-08-11T10:28:58.23019?x=MEuq1SNTc////
 
 Cel reference : cel://Follow/Sun:Jupiter/2015-01-24T06:07:30.46084?x=AF1lfLeEaRA&y=oBy1pe9Z4wM&z=AB1Iv6yCIww&ow=0.8869774563575695&ox=0.06832696938807528&oy=-0.4508429560919553&oz=-0.07307803453835059&select=Sun:Jupiter&fov=35.229300000000016&ts=1000.0&ltd=0&p=1&rf=3972999&lm=0&tsrc=0&ver=3
 
+### Haumea seen from a spacecraft
+
+[![Haumea seen from a spacecraft](screenshots/Haumea+Ship.png)](screenshots/Haumea+Ship.png)
+
+
 ## Procedural planet
 
 ### Rocky planet
