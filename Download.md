@@ -1,5 +1,11 @@
 ## Binaries
 
+### Development builds
+
+* **Windows** : Incoming
+* **MacOS** : [cosmonium-0.2.0.dev57_macosx_10_9_x86_64.zip]https://github.com/cosmonium/cosmonium/releases/download/latest-dev-build/cosmonium-0.2.0.dev57_macosx_10_9_x86_64.zip)
+* **Linux** : Incoming
+
 ### Version 0.2.0
 
 This is the latest stable version of Cosmonium :
