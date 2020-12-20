@@ -1,3 +1,28 @@
+## Version 0.2.1 (Ongoing)
+
+## Features
+
+* Italian translation
+* Improve editor layout
+* Add overlap support for heightmap and textures
+* Add navigation controller
+* Add galaxy and atmosphere in cel render flags
+* Add position and anchor in cel print command
+* Support configuration of the home system and start body in the config file
+* Add track body camera controller
+
+## Bugfixes
+
+* Fix crash of editor and preference panels
+* Fix bad performance due to runaway task
+* Fix shadows of single planets and nested systems
+* Clean up frame configuration
+* Keep untranslated names for scripts
+* Timed cel commands should not run when other commands are active
+* Fix orbit cel command
+* Load cel scripts as UTF-8 by default
+* Correctly copy and update named orbits and rotations
+
 ## Version 0.2.0
 
 ### Features
