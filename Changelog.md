@@ -1,15 +1,27 @@
-## Version 0.2.1 (Ongoing)
+## Version 0.2.1
 
 ## Features
 
 * Italian translation
 * Improve editor layout
 * Add overlap support for heightmap and textures
+* Make heightmap scale and offset more user friendly
+* Separate data interpolator and filter configurations
 * Add navigation controller
-* Add galaxy and atmosphere in cel render flags
-* Add position and anchor in cel print command
 * Support configuration of the home system and start body in the config file
 * Add track body camera controller
+* Make the ship rotation more reactive
+* Rework camera controller API
+* Add basic support for texture reference
+* Allow override of body scale in the surface description
+* Add more advanced options in the preference panel
+* Separate orientation and position interpolation in autopilot
+* Add basic plugin support
+* Add galaxy and atmosphere in cel render flags
+* Add position and anchor in cel print command
+* Add setsurface cel command
+* Add options in set cel command to change the ship, navigation controller or camera mode
+* Add support of UTC date in cel time command
 
 ## Bugfixes
 
@@ -22,6 +34,10 @@
 * Fix orbit cel command
 * Load cel scripts as UTF-8 by default
 * Correctly copy and update named orbits and rotations
+* Fix disappearing ring shadows when switching surfaces
+* Fix disappearing sphere self shadows when switching surfaces
+* Use distance to surface iso distance to centre when searching for nearest body
+* Use lonlat reference frame when moving on the surface
 
 ## Version 0.2.0
 
