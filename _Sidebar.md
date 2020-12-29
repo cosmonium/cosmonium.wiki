@@ -14,4 +14,5 @@
   * [[Scripting]]
   * [[Configuration]]
   * [[Addons]]
+  * [[SDK]]
   * [[Debugging]]
