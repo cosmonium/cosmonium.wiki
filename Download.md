@@ -1,10 +1,19 @@
 ## Binaries
 
-### Development builds
+### Version 0.2.1
 
-* **Windows** : Incoming
-* **MacOS** : [cosmonium-0.2.0.dev57_macosx_10_9_x86_64.zip](https://github.com/cosmonium/cosmonium/releases/download/latest-dev-build/cosmonium-0.2.0.dev57_macosx_10_9_x86_64.zip)
-* **Linux** : Incoming
+This is the latest stable version of Cosmonium :
+
+* **Windows** : [cosmonium-0.2.1_win_amd64.exe](https://github.com/cosmonium/cosmonium/releases/download/v0.2.1/cosmonium-0.2.1_win_amd64.exe)
+* **MacOS** : [cosmonium-0.2.1_macosx_10_9_x86_64.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.2.1/cosmonium-0.2.1_macosx_10_9_x86_64.zip)
+* **Linux** : [cosmonium-0.2.1_linux_x86_64.tar.gz](https://github.com/cosmonium/cosmonium/releases/download/v0.2.1/cosmonium-0.2.1_manylinux1_x86_64.tar.gz)
+
+## Extra textures
+
+* HD : [cosmonium-hd.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.0/cosmonium-hd.zip)
+* UHD : [cosmonium-uhd.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.0/cosmonium-uhd.zip)
+
+# Past versions
 
 ### Version 0.2.0
 
@@ -13,13 +22,6 @@ This is the latest stable version of Cosmonium :
 * **Windows** : [cosmonium-0.2.0_win_amd64.exe](https://github.com/cosmonium/cosmonium/releases/download/v0.2.0/cosmonium-0.2.0_win_amd64.exe)
 * **MacOS** : [cosmonium-0.2.0_macosx_10_9_x86_64.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.2.0/cosmonium-0.2.0_macosx_10_9_x86_64.zip)
 * **Linux** : [cosmonium-0.2.0_linux_x86_64.tar.gz](https://github.com/cosmonium/cosmonium/releases/download/v0.2.0/cosmonium-0.2.0_manylinux1_x86_64.tar.gz)
-
-## Extra textures
-
-* HD : [cosmonium-hd.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.0/cosmonium-hd.zip)
-* UHD : [cosmonium-uhd.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.0/cosmonium-uhd.zip)
-
-# Past versions
 
 ### Old development builds
 
