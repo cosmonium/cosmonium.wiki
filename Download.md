@@ -1,5 +1,13 @@
 ## Binaries
 
+### Latest development build
+
+This is the latest development build, this version is still a work in progress and may contains many bugs.
+
+* **Windows** : [cosmonium-0.3.0.dev581_win_amd64.exe](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev581/cosmonium-0.3.0.dev581_win_amd64.exe) ([sha512](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev581/cosmonium-0.3.0.dev581_win_amd64.exe.sha512))
+* **MacOS** : Todo
+* **Linux** : [cosmonium-0.3.0.dev581_manylinux2014_x86_64.tar.gz](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev581/cosmonium-0.3.0.dev581_manylinux2014_x86_64.tar.gz) ([sha512](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev581/cosmonium-0.3.0.dev581_manylinux2014_x86_64.tar.gz.sha512))
+
 ### Version 0.2.1
 
 This is the latest stable version of Cosmonium :
