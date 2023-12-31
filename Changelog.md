@@ -1,3 +1,10 @@
+## Version 0.2.1.1
+
+## Bugfixes
+
+* Critical bugfix release for Windows 10 20H2 (see https://github.com/cosmonium/cosmonium/issues/21 and https://tinyurl.com/y3dm3h86)
+
+
 ## Version 0.2.1
 
 ## Features
