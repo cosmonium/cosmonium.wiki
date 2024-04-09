@@ -10,7 +10,7 @@ For v0.3.0 dev builds:
 
 For releases before v0.3.0:
 
-* On **Windows** : `C:\\Users\\\<username>\\AppData\\Local\\cosmonium\\output.log
+* On **Windows** : `C:\\Users\\\<username>\\AppData\\Local\\cosmonium\\output.log`
 * On **Linux** : `~/.local/share/cosmonium/output.log`
 * On **MacOS** : `~/Library/Logs/cosmonium/output.log`
 
