@@ -1,12 +1,12 @@
 ## Binaries
 
-### Latest development build
+### Version 0.3.0.dev837
 
 This is a development build, this version is still a work in progress and may contains many bugs.
 
-* **Windows** : [cosmonium-0.3.0.dev837_win_amd64.exe](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_win_amd64.exe) ([sha512](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_win_amd64.exe.sha512))
-* **MacOS** : [cosmonium-0.3.0.dev837_macosx_10_9_x86_64.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_macosx_10_9_x86_64.zip) ([sha512](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_macosx_10_9_x86_64.zip.sha512))
-* **Linux** : [cosmonium-0.3.0.dev837_manylinux2014_x86_64.tar.gz](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_manylinux2014_x86_64.tar.gz) ([sha512](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_manylinux2014_x86_64.tar.gz.sha512))
+* **Windows** : [cosmonium-0.3.0.dev876_win_amd64.exe](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev876/cosmonium-0.3.0.dev876_win_amd64.exe) ([sha512](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev876/cosmonium-0.3.0.dev876_win_amd64.exe.sha512))
+* **MacOS** : [cosmonium-0.3.0.dev876_macosx_10_9_x86_64.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev876/cosmonium-0.3.0.dev876_macosx_10_9_x86_64.zip) ([sha512](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev876/cosmonium-0.3.0.dev876_macosx_10_9_x86_64.zip.sha512))
+* **Linux** : [cosmonium-0.3.0.dev876_manylinux2014_x86_64.tar.gz](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev876/cosmonium-0.3.0.dev876_manylinux2014_x86_64.tar.gz) ([sha512](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev876/cosmonium-0.3.0.dev876_manylinux2014_x86_64.tar.gz.sha512))
 
 ### Version 0.2.1
 
@@ -22,6 +22,14 @@ This is the latest stable version of Cosmonium :
 * UHD : [cosmonium-uhd.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.1.0/cosmonium-uhd.zip)
 
 # Past versions
+
+### Version 0.3.0.dev837
+
+This is a development build, this version is still a work in progress and may contains many bugs.
+
+* **Windows** : [cosmonium-0.3.0.dev837_win_amd64.exe](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_win_amd64.exe) ([sha512](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_win_amd64.exe.sha512))
+* **MacOS** : [cosmonium-0.3.0.dev837_macosx_10_9_x86_64.zip](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_macosx_10_9_x86_64.zip) ([sha512](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_macosx_10_9_x86_64.zip.sha512))
+* **Linux** : [cosmonium-0.3.0.dev837_manylinux2014_x86_64.tar.gz](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_manylinux2014_x86_64.tar.gz) ([sha512](https://github.com/cosmonium/cosmonium/releases/download/v0.3.0.dev837/cosmonium-0.3.0.dev837_manylinux2014_x86_64.tar.gz.sha512))
 
 ### Version 0.3.0.dev581
 
